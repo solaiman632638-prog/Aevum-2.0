@@ -1,10 +1,11 @@
 import { BRAND } from '../brand'
+import { ProductPouch } from './ProductPouch'
 
 export function Hero() {
   return (
     <header className="hero">
       <div className="hero__atmosphere" aria-hidden="true" />
-      <div className="hero__scan" aria-hidden="true" />
+      <div className="hero__glow" aria-hidden="true" />
 
       <nav className="nav" aria-label="Primary">
         <div className="container nav__inner">
@@ -16,10 +17,8 @@ export function Hero() {
       </nav>
 
       <div className="container hero__shell">
-        <h1 className="hero__brand reveal">
-          <span>{BRAND.name}</span>
-        </h1>
         <div className="hero__copy">
+          <h1 className="hero__brand reveal">{BRAND.name}</h1>
           <p className="hero__headline reveal reveal-d1">
             The foundation layer for your peptide protocol.
           </p>
@@ -29,13 +28,17 @@ export function Hero() {
           </p>
           <div className="hero__actions reveal reveal-d3">
             <a className="btn btn--primary" href="#waitlist">
-              Request access
+              Join the waitlist
             </a>
             <a className="btn btn--ghost" href="#formula">
-              Full formula
+              See the formula
             </a>
           </div>
           <p className="hero__meta reveal reveal-d4">{BRAND.productLine}</p>
+        </div>
+
+        <div className="hero__visual reveal reveal-d2" aria-hidden="true">
+          <ProductPouch />
         </div>
       </div>
     </header>

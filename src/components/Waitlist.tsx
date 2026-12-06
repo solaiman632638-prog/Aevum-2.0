@@ -86,7 +86,7 @@ export function Waitlist() {
                 />
               </div>
               <button className="btn btn--primary" type="submit">
-                Join waitlist
+                  Join subscription waitlist
               </button>
             </div>
             <p
