@@ -21,7 +21,7 @@ export function Hero() {
         </h1>
         <div className="hero__copy">
           <p className="hero__headline reveal reveal-d1">
-            The substrate layer for your peptide protocol.
+            The foundation layer for your peptide protocol.
           </p>
           <p className="hero__support reveal reveal-d2">
             A daily foundation drink for collagen synthesis, tissue repair, and GH

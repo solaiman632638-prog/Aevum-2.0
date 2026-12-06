@@ -1,8 +1,8 @@
-# Substrat
+# Vitae
 
-DTC landing + waitlist for **Substrat** — Performance Biochemistry drink for peptide-protocol users.
+DTC landing + waitlist for **Vitae** — Performance Biochemistry drink for peptide-protocol users.
 
-Working brand name from strategy direction (compound / building-block). Swap via `src/brand.ts`.
+Brand name is locked in `src/brand.ts`.
 
 ## Run locally
 

@@ -1,13 +1,13 @@
 /**
- * Working brand constants — swap name/tagline here when the name locks.
- * Current working name: Substrat (compound / building-block direction).
+ * Locked brand constants — Vitae (Dec 6, 2026).
+ * Keep productLine / documentTitle in sync when renaming surfaces.
  */
 export const BRAND = {
-  name: 'Substrat',
+  name: 'Vitae',
   /** Short product line under the brand */
   productLine: 'Performance Biochemistry',
   /** Meta / document title */
-  documentTitle: 'Substrat — Performance Biochemistry',
+  documentTitle: 'Vitae — Performance Biochemistry',
   /** Pricing signal for waitlist copy */
   priceRange: '$65–80 / month',
 } as const
@@ -63,4 +63,4 @@ export const FORMULA = [
   },
 ] as const
 
-export const WAITLIST_STORAGE_KEY = 'substrat-waitlist-emails'
+export const WAITLIST_STORAGE_KEY = 'vitae-waitlist-emails'
